@@ -1,0 +1,31 @@
+.card {
+  background-image: url(podklad.avif);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  text-align: left;
+  width: 320px;
+  font-family: "Newsreader", serif;
+  font-weight: 500;
+}
+
+.name {
+  font-weight: 600;
+  font-size: 2.074em;
+  color: #28190e;
+  margin-bottom: 0.2em;
+}
+.funkce {
+  font-size: 1.44em;
+  font-style: italic;
+  font-weight: 300;
+}
+.kontakt {
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  text-align: right;
+}
